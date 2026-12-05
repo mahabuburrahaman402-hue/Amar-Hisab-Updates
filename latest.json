@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "3.6",
-  "apkUrl": "https://github.com/mahabuburrahaman402-hue/Amar-Hisab-Updates/releases/download/v3.6/Amar-Hisab-3.6.apk",
-  "sha256": "aa3b386848b35904d2c560b960c549f631817e4a961eb15e6321e04d52f25309",
-  "releaseNotes": "আমার হিসাব সংস্করণ ৩.৬",
+  "versionCode": 10,
+  "versionName": "3.5",
+  "apkUrl": "https://github.com/mahabuburrahaman402-hue/Amar-Hisab-Updates/releases/download/v3.5/Amar-Hisab-3.5.apk",
+  "sha256": "c4b2aeeea710018dca1c3cee274b7c5024203d0000da3d40bc665c09eb70654e",
+  "releaseNotes": "আমার হিসাব সংস্করণ ৩.৫",
   "applicationId": "com.amarhisab"
 }
